@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+bin/
+obj/
+
+# IDE
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Environment
+.env
+appsettings.Development.json
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Angular
+.angular/
+
+# EF Migrations snapshots (keep .cs files)
+**/Migrations/*.Designer.cs
+
+# Temp files
+render.html
+*.py
